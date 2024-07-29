@@ -5,7 +5,8 @@ Welcome to the VFX Editor User Guide. The plugin is relatively straightforward, 
 Each tool and feature in the plugin will be shortly explained, per interface.
  
 ## Main Interface
-![Interface Image](/assets/main.png)
+![Main](https://github.com/user-attachments/assets/27235d52-7edf-4ee0-9b46-e246f9225791)
+
 
 By default, the default interface features a topbar that contains a list of the current items, a button to add the currently selected item in the Explorer, a button to open the Texture Storage and a button to open the settings.
 
@@ -27,7 +28,7 @@ Right clicking a property will allow you to copy it's value or paste it's value 
 Also, something to keep in mind while using the plugin is that changes are recorded automatically and can be reverted through CTRL+Z. This is also the case for changes made to multiple properties at once.
 
 ## Texture Storage/Picker
-![Interface Image](/assets/texture.png)
+![Texture](https://github.com/user-attachments/assets/55190b88-673a-4d09-9aee-32a3b676fa48)
 
 The texture picker contains a simple file system in which textures and folders can be stored up to any depth. This menu can be opened by clicking the Texture Storage button in the topbar, or by clicking a texture property. 
 
@@ -38,7 +39,7 @@ When you've got a list of textures, you can hold the control key to select multi
 When you right click a texture, you can edit it, move it or delete it. The texture storage has full support for flipbooks and displays them in the editor, but requires HTTP request support to display some textures. If a texture is not displayed, turn on HTTP requests in the Studio settings.
 
 ## NumberSequence Editor
-![Interface Image](/assets/number.png)
+![Number](https://github.com/user-attachments/assets/a47b0ae7-5859-4c14-b973-192a2d24cb33)
 
 The NumberSequence editor is a carbon copy of the existing Studio editor, with a few added features. Clicking in the graph will place a graph point which is by default linearly interpolated. However, right clicking will open up a context menu in which easing styles and directions can be configured. Selecting "bezier" will show handles that can be dragged in order to customize the bezier curve. These styles will be saved through attributes. If this attribute is lost, all easing data will be reset and a new curve will be generated based on the current points.
 
@@ -47,12 +48,12 @@ Nodes can be dragged around freely and order will be arranged depending on posit
 Values can also be customized by hand through the text boxes in the bottom of the screen. 
 
 ## ColorSequence Editor
-![Interface Image](/assets/color.png)
+![Color](https://github.com/user-attachments/assets/5b69ce4b-4b65-476c-b2ea-a83118d57660)
 
 The ColorSequence editor is just a visual and functional refresh of the existing editor. As such, there's no new features to be found here and usage should be fairly straightforward.
 
 ## Settings
-![Interface Image](/assets/settings.png)
+![Settings](https://github.com/user-attachments/assets/3ae946c9-59a3-49f9-b6df-d0ea823578b6)
 
 The settings allow you to customize certain aspects of the plugin. The available options are:
 - **Lightweight Mode**: This feature is further explained below.
@@ -63,7 +64,7 @@ The settings allow you to customize certain aspects of the plugin. The available
 - **Graph Editor Default Style**: The default style for the graph editor when creating new nodes. The default is "Linear".
 
 ## Lightweight Mode
-![Interface Image](/assets/lightweight.png)
+![Lightweight](https://github.com/user-attachments/assets/4fc8b988-3398-4aa7-9a18-547b0f31433e)
 
 We recognize that getting used to the plugin may require an initial learning curve. We want to make this plugin as easy to use as possible, and as such, Lightweight Mode was created. It is designed to mimic the existing Studio properties window as closely as possible, while still offering the benefits of the plugin. This mode can be toggled in the settings. We recommend you to place this mode where you'd normally place your properties window. 
 
