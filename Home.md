@@ -27,7 +27,7 @@ Right clicking a property will allow you to copy it's value or paste it's value 
 Also, something to keep in mind while using the plugin is that changes are recorded automatically and can be reverted through CTRL+Z. This is also the case for changes made to multiple properties at once.
 
 ## Texture Storage/Picker
-![Interface Image](/assets/texture.png)
+![Interface Image](/assets/texture.gif)
 
 The texture picker contains a simple file system in which textures and folders can be stored up to any depth. This menu can be opened by clicking the Texture Storage button in the topbar, or by clicking a texture property. 
 
@@ -38,7 +38,7 @@ When you've got a list of textures, you can hold the control key to select multi
 When you right click a texture, you can edit it, move it or delete it. The texture storage has full support for flipbooks and displays them in the editor, but requires HTTP request support to display some textures. If a texture is not displayed, turn on HTTP requests in the Studio settings.
 
 ## NumberSequence Editor
-![Interface Image](/assets/number.png)
+![Interface Image](/assets/number.gif)
 
 The NumberSequence editor is a carbon copy of the existing Studio editor, with a few added features. Clicking in the graph will place a graph point which is by default linearly interpolated. However, right clicking will open up a context menu in which easing styles and directions can be configured. Selecting "bezier" will show handles that can be dragged in order to customize the bezier curve. These styles will be saved through attributes. If this attribute is lost, all easing data will be reset and a new curve will be generated based on the current points.
 
@@ -47,7 +47,7 @@ Nodes can be dragged around freely and order will be arranged depending on posit
 Values can also be customized by hand through the text boxes in the bottom of the screen. 
 
 ## ColorSequence Editor
-![Interface Image](/assets/color.png)
+![Interface Image](/assets/color.gif)
 
 The ColorSequence editor is just a visual and functional refresh of the existing editor. As such, there's no new features to be found here and usage should be fairly straightforward.
 
