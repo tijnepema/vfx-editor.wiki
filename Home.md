@@ -5,7 +5,8 @@ Welcome to the VFX Editor User Guide. The plugin is relatively straightforward, 
 Each tool and feature in the plugin will be shortly explained, per interface.
  
 ## Main Interface
-![Interface Image](/assets/main.png)
+![Main](https://github.com/user-attachments/assets/27235d52-7edf-4ee0-9b46-e246f9225791)
+
 
 By default, the default interface features a topbar that contains a list of the current items, a button to add the currently selected item in the Explorer, a button to open the Texture Storage and a button to open the settings.
 
@@ -52,7 +53,7 @@ Values can also be customized by hand through the text boxes in the bottom of th
 The ColorSequence editor is just a visual and functional refresh of the existing editor. As such, there's no new features to be found here and usage should be fairly straightforward.
 
 ## Settings
-![Interface Image](/assets/settings.png)
+![Settings](https://github.com/user-attachments/assets/3ae946c9-59a3-49f9-b6df-d0ea823578b6)
 
 The settings allow you to customize certain aspects of the plugin. The available options are:
 - **Lightweight Mode**: This feature is further explained below.
@@ -63,7 +64,7 @@ The settings allow you to customize certain aspects of the plugin. The available
 - **Graph Editor Default Style**: The default style for the graph editor when creating new nodes. The default is "Linear".
 
 ## Lightweight Mode
-![Interface Image](/assets/lightweight.png)
+![Lightweight](https://github.com/user-attachments/assets/4fc8b988-3398-4aa7-9a18-547b0f31433e)
 
 We recognize that getting used to the plugin may require an initial learning curve. We want to make this plugin as easy to use as possible, and as such, Lightweight Mode was created. It is designed to mimic the existing Studio properties window as closely as possible, while still offering the benefits of the plugin. This mode can be toggled in the settings. We recommend you to place this mode where you'd normally place your properties window. 
 
