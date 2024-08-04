@@ -28,7 +28,7 @@ Right clicking a property will allow you to copy it's value or paste it's value 
 Also, something to keep in mind while using the plugin is that changes are recorded automatically and can be reverted through CTRL+Z. This is also the case for changes made to multiple properties at once.
 
 ## Texture Storage/Picker
-![Interface Image](/assets/texture.gif)
+![Interface Image](https://github.com/user-attachments/assets/47e28697-8ab6-4ec0-83c4-f86cc6fab15d)
 
 The texture picker contains a simple file system in which textures and folders can be stored up to any depth. This menu can be opened by clicking the Texture Storage button in the topbar, or by clicking a texture property. 
 
@@ -39,7 +39,8 @@ When you've got a list of textures, you can hold the control key to select multi
 When you right click a texture, you can edit it, move it or delete it. The texture storage has full support for flipbooks and displays them in the editor, but requires HTTP request support to display some textures. If a texture is not displayed, turn on HTTP requests in the Studio settings.
 
 ## NumberSequence Editor
-![Interface Image](/assets/number.gif)
+
+![Interface Image](https://github.com/user-attachments/assets/adf0cc45-e17d-4088-9083-bd2f7d177930)
 
 The NumberSequence editor is a carbon copy of the existing Studio editor, with a few added features. Clicking in the graph will place a graph point which is by default linearly interpolated. However, right clicking will open up a context menu in which easing styles and directions can be configured. Selecting "bezier" will show handles that can be dragged in order to customize the bezier curve. These styles will be saved through attributes. If this attribute is lost, all easing data will be reset and a new curve will be generated based on the current points.
 
@@ -48,7 +49,8 @@ Nodes can be dragged around freely and order will be arranged depending on posit
 Values can also be customized by hand through the text boxes in the bottom of the screen. 
 
 ## ColorSequence Editor
-![Interface Image](/assets/color.gif)
+![Interface Image](https://github.com/user-attachments/assets/158f7d23-f067-4ad3-9335-1b01dba7f250)
+
 
 The ColorSequence editor is just a visual and functional refresh of the existing editor. As such, there's no new features to be found here and usage should be fairly straightforward.
 
