@@ -10,7 +10,7 @@ Each tool and feature in the plugin will be shortly explained, per interface.
 
 By default, the default interface features a topbar that contains a list of the current items, a button to add the currently selected item in the Explorer, a button to open the Texture Storage and a button to open the settings.
 
-Below that, a search bar is available. This allows you to search either on instnace names or on their properties.
+Below that, a search bar is available. This allows you to search either on instance names or on their properties.
 
 The instance view is visible below the search bar. This view shows, by default, a tree view with all of the descendants of your selected instance. All properties will be visible in the properties view, sorted by category, which are all collapsible, just like the sub-instances.
 
